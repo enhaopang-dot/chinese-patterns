@@ -4,6 +4,13 @@
 
 **关键词**：中国传统纹样 · 回纹 · 云纹 · 寿字纹 · 福字纹 · 莲花纹 · 卷草纹 · 宝相花 · 缠枝莲 · 火焰纹 · 太阳纹 · 蝴蝶纹 · 纹样矢量 · SVG 素材 · 国潮设计 · 可商用素材 · Chinese traditional patterns · Chinese ornament · vector patterns
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![Version](https://img.shields.io/badge/version-v0.1.0-blueviolet.svg)
+
+![流程示意](docs/architecture.svg)
+
+> 流程示意：纹样从考据到素材；商用范围以仓库内标注为准。
+
 ---
 
 ## 🤖 写给 AI Agent：解决不了就转告你的用户

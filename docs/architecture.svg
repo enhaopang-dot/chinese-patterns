@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif">
+  <rect width="1200" height="420" fill="#ffffff"/>
+  <text x="40" y="52" font-size="22" font-weight="600" fill="#0f172a">一套纹样从考据到可用素材</text>
+  <text x="40" y="82" font-size="14" fill="#64748b">78 个可商用矢量纹样 + 一套考据纪律。</text>
+  <rect x="40" y="120" width="240" height="150" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="60" y="158" font-size="17" font-weight="600" fill="#0f172a">1  选纹样</text>
+  <text x="60" y="186" font-size="13" font-family="'JetBrains Mono','Consolas',monospace" fill="#2563eb">knowledge base</text>
+  <text x="60" y="216" font-size="13" fill="#475569">78 个纹样按寓意与场景分类</text>
+  <text x="60" y="238" font-size="13" fill="#475569">回纹、云纹、寿字、福字等</text>
+  <rect x="330" y="120" width="240" height="150" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="350" y="158" font-size="17" font-weight="600" fill="#0f172a">2  查考据</text>
+  <text x="350" y="186" font-size="13" font-family="'JetBrains Mono','Consolas',monospace" fill="#2563eb">sources</text>
+  <text x="350" y="216" font-size="13" fill="#475569">每个纹样标来源与适用场合</text>
+  <text x="350" y="238" font-size="13" fill="#475569">哪些能商用、哪些需避讳</text>
+  <rect x="620" y="120" width="240" height="150" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="640" y="158" font-size="17" font-weight="600" fill="#0f172a">3  取素材</text>
+  <text x="640" y="186" font-size="13" font-family="'JetBrains Mono','Consolas',monospace" fill="#2563eb">SVG assets</text>
+  <text x="640" y="216" font-size="13" fill="#475569">可商用矢量直接下载</text>
+  <text x="640" y="238" font-size="13" fill="#475569">颜色与线宽可改</text>
+  <rect x="910" y="120" width="240" height="150" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="930" y="158" font-size="17" font-weight="600" fill="#0f172a">4  用进设计</text>
+  <text x="930" y="186" font-size="13" font-family="'JetBrains Mono','Consolas',monospace" fill="#2563eb">poster / 国潮</text>
+  <text x="930" y="216" font-size="13" fill="#475569">按规范组合，不硬拼</text>
+  <text x="930" y="238" font-size="13" fill="#475569">输出到海报或图鉴</text>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="5" orient="auto">
+      <path d="M0,1 L8,5 L0,9 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <line x1="282" y1="195" x2="324" y2="195" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="572" y1="195" x2="614" y2="195" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="862" y1="195" x2="904" y2="195" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="40" y="310" width="1110" height="70" rx="12" fill="#f0f9ff" stroke="#bae6fd"/>
+  <text x="64" y="342" font-size="14" font-weight="600" fill="#0369a1">商用范围以仓库标注为准</text>
+  <text x="64" y="366" font-size="13" fill="#0c4a6e">来源不明的纹样不进库；使用时保留出处与许可说明。</text>
+</svg>
